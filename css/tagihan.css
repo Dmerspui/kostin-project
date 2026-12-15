@@ -1,0 +1,9 @@
+.bill-box-full {
+  background: white;
+  border: 1px solid #E2E8F0;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

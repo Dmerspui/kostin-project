@@ -1,0 +1,13 @@
+.auth-card h1 {
+  font-size: 24px;
+  color: #28756C;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-card p.subtitle {
+  text-align: center;
+  color: #64748B;
+  margin-bottom: 25px;
+  font-size: 14px;
+}

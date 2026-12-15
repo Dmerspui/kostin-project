@@ -1,0 +1,13 @@
+.status-box {
+  background-color: #F5E1E4;
+  color: #1E293B;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-align: right;
+}
+
+.status-box div {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 2px;
+}

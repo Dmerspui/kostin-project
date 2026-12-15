@@ -1,0 +1,18 @@
+Login Thomas/12345
+
+nunjukin bayar tagihan
+
+nunjukin informasiyang live
+
+buat nunjukin informasi itu connect to database
+UPDATE `informasi`
+SET `isi` = 'Air mati sementara 09.00 - 12.00 WIB. Pompa air lantai 2 sedang diperbaiki teknisi. Mohon simpan air secukupnya.'
+WHERE `id` = 'IN001';
+
+buat laundry terus lihat databasenya
+
+test akun baru sama cookie n sessionnya
+
+
+amit amit
+C:\xampp\php\php.exe -S localhost:1234
